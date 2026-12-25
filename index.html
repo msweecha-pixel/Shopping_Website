@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEasy - Online Shopping</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<!-- Header -->
+<header>
+
+<nav class="navbar">
+
+<div class="logo">
+    <h2>ShopEasy</h2>
+</div>
+
+<div class="search-box">
+    <input type="text" placeholder="Search Products...">
+    <button>
+        <i class="fa fa-search"></i>
+    </button>
+</div>
+
+<div class="menu">
+
+<a href="index.html">Home</a>
+
+<a href="#products">Products</a>
+
+<a href="login.html">Login</a>
+
+<a href="cart.html">
+<i class="fa-solid fa-cart-shopping"></i>
+Cart
+<span id="cart-count">0</span>
+</a>
+
+</div>
+
+</nav>
+
+</header>
+
+<!-- Hero Section -->
+
+<section class="hero">
+
+<div class="hero-text">
+
+<h1>Big Sale is Live!</h1>
+
+<p>Up to 70% OFF on Electronics, Fashion & Accessories</p>
+
+<a href="#products" class="btn">Shop Now</a>
+
+</div>
+
+</section>
+
+<!-- Categories -->
+
+<section class="categories">
+
+<h2>Shop By Category</h2>
+
+<div class="category-container">
+
+<div class="category">
+<img src="images/electronics.jpg">
+<h3>Electronics</h3>
+</div>
+
+<div class="category">
+<img src="images/fashion.jpg">
+<h3>Fashion</h3>
+</div>
+
+<div class="category">
+<img src="images/shoes.jpg">
+<h3>Shoes</h3>
+</div>
+
+<div class="category">
+<img src="images/watch.jpg">
+<h3>Watches</h3>
+</div>
+
+</div>
+
+</section>
+
+<!-- Products -->
+
+<section id="products">
+
+<h2>Featured Products</h2>
+
+<div class="product-container">
+
+<div class="product-card">
+
+<img src="images/laptop.jpg">
+
+<h3>HP Laptop</h3>
+
+<p>₹55,000</p>
+
+<button onclick="addToCart('HP Laptop',55000)">
+Add To Cart
+</button>
+
+</div>
+
+<div class="product-card">
+
+<img src="images/mobile.jpg">
+
+<h3>Samsung Mobile</h3>
+
+<p>₹20,000</p>
+
+<button onclick="addToCart('Samsung Mobile',20000)">
+Add To Cart
+</button>
+
+</div>
+
+<div class="product-card">
+
+<img src="images/headphone.jpg">
+
+<h3>Wireless Headphones</h3>
+
+<p>₹2,500</p>
+
+<button onclick="addToCart('Headphones',2500)">
+Add To Cart
+</button>
+
+</div>
+
+<div class="product-card">
+
+<img src="images/watch.jpg">
+
+<h3>Smart Watch</h3>
+
+<p>₹5,000</p>
+
+<button onclick="addToCart('Smart Watch',5000)">
+Add To Cart
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Footer -->
+
+<footer>
+
+<p>© 2026 ShopEasy | All Rights Reserved.</p>
+
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
